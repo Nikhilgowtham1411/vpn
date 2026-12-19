@@ -33,4 +33,4 @@ A VPN can change the network exit region and route. It cannot override X account
 
 ## Status
 
-Initial Android project scaffolding. Live VPN connectivity is not enabled until the WireGuard tunnel integration and real server profiles are configured and tested.
+Android client with a real WireGuard tunnel (official wireguard-android library). Import your own .conf per country, or add a free Cloudflare WARP profile on-device. Server profiles are stored locally; no private keys are in this repo.
