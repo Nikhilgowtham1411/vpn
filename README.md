@@ -14,7 +14,7 @@ An Android-first, WireGuard-based VPN focused on reliable X media access, low la
 ## Planned Android features
 
 - Server selection by measured latency and health, not country labels alone.
-- Singapore, Japan, Netherlands, Germany, UK, and US endpoint profiles (only after servers are deployed and verified).
+- Singapore, Japan, South Korea, Australia, Netherlands, Germany, UK, France, Ireland, Sweden, US (NY, LA), Canada and Brazil endpoint profiles (only after servers are deployed and verified).
 - X-focused split tunneling.
 - Automatic reconnect, tunnel status, and connection diagnostics.
 - Importable WireGuard configuration for initial testing.

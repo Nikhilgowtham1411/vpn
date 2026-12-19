@@ -34,7 +34,15 @@ private fun XMediaVpnScreen() {
         Region("Netherlands", "Amsterdam", "Europe • planned endpoint"),
         Region("Germany", "Frankfurt", "Europe • planned endpoint"),
         Region("United Kingdom", "London", "Europe • planned endpoint"),
-        Region("United States", "New York", "North America • planned endpoint")
+        Region("United States", "New York", "North America • planned endpoint"),
+        Region("United States", "Los Angeles", "North America • planned endpoint"),
+        Region("Canada", "Toronto", "North America • planned endpoint"),
+        Region("Ireland", "Dublin", "Europe • planned endpoint"),
+        Region("France", "Paris", "Europe • planned endpoint"),
+        Region("Sweden", "Stockholm", "Europe • planned endpoint"),
+        Region("South Korea", "Seoul", "Asia • planned endpoint"),
+        Region("Australia", "Sydney", "Oceania • planned endpoint"),
+        Region("Brazil", "São Paulo", "South America • planned endpoint")
     )
     var selected by remember { mutableStateOf(regions.first()) }
     MaterialTheme(colorScheme = darkColorScheme(
